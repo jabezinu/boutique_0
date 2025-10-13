@@ -3,8 +3,17 @@ import { products } from '../utils/data';
 
 const Shop = () => {
   const [filter, setFilter] = useState('All');
+  const [selectedProduct, setSelectedProduct] = useState(null);
 
   const filteredProducts = filter === 'All' ? products : products.filter(p => p.category === filter);
+
+  const openModal = (product) => {
+    setSelectedProduct(product);
+  };
+
+  const closeModal = () => {
+    setSelectedProduct(null);
+  };
 
   const categories = ['All', 'Dresses', 'Suits', 'Casual'];
 
@@ -46,7 +55,7 @@ const Shop = () => {
                   <img
                     src={product.image}
                     alt={product.name}
-                    className="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500"
+                    className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all duration-300"></div>
                   <div className="absolute top-4 right-4">
@@ -69,7 +78,7 @@ const Shop = () => {
                     <button className="flex-1 bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold py-3 px-4 rounded-full shadow-md transform hover:scale-105 transition-all duration-300">
                       Add to Cart
                     </button>
-                    <button className="bg-gray-100 hover:bg-gray-200 p-3 rounded-full transition-colors duration-200">
+                    <button className="bg-gray-100 hover:bg-gray-200 p-3 rounded-full transition-colors duration-200" onClick={() => openModal(product)}>
                       <svg className="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
@@ -93,6 +102,88 @@ const Shop = () => {
           </div>
         </div>
       </div>
+
+      {/* Product Modal */}
+      {selectedProduct && (
+        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
+          <div className="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div className="relative">
+              {/* Close Button */}
+              <button
+                onClick={closeModal}
+                className="absolute top-4 right-4 bg-gray-100 hover:bg-gray-200 p-2 rounded-full transition-colors duration-200 z-10"
+              >
+                <svg className="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-0">
+                {/* Product Image */}
+                <div className="p-6">
+                  <img
+                    src={selectedProduct.image}
+                    alt={selectedProduct.name}
+                    className="w-full h-80 object-cover rounded-xl"
+                  />
+                </div>
+
+                {/* Product Details */}
+                <div className="p-6 flex flex-col justify-between">
+                  <div>
+                    <div className="mb-4">
+                      <span className="bg-rose-100 text-rose-600 px-3 py-1 rounded-full text-sm font-medium">
+                        {selectedProduct.category}
+                      </span>
+                    </div>
+
+                    <h2 className="text-3xl font-bold text-gray-800 mb-4">{selectedProduct.name}</h2>
+
+                    <div className="text-4xl font-bold text-rose-500 mb-6">{selectedProduct.price}</div>
+
+                    <div className="space-y-4 mb-6">
+                      <div>
+                        <h3 className="text-lg font-semibold text-gray-800 mb-2">Description</h3>
+                        <p className="text-gray-600 leading-relaxed">
+                          This exquisite {selectedProduct.name.toLowerCase()} combines timeless elegance with contemporary style.
+                          Crafted with premium materials and attention to detail, it's perfect for any occasion.
+                        </p>
+                      </div>
+
+                      <div>
+                        <h3 className="text-lg font-semibold text-gray-800 mb-2">Features</h3>
+                        <ul className="text-gray-600 space-y-1">
+                          <li>• Premium quality materials</li>
+                          <li>• Expert craftsmanship</li>
+                          <li>• Versatile styling options</li>
+                          <li>• Comfortable fit</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <h3 className="text-lg font-semibold text-gray-800 mb-2">Care Instructions</h3>
+                        <p className="text-gray-600 text-sm">
+                          Dry clean only. Store in a cool, dry place away from direct sunlight.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Action Buttons */}
+                  <div className="space-y-3">
+                    <button className="w-full bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold py-4 px-6 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">
+                      Add to Cart - {selectedProduct.price}
+                    </button>
+                    <button className="w-full border-2 border-rose-500 text-rose-500 hover:bg-rose-500 hover:text-white font-semibold py-3 px-6 rounded-full transition-all duration-300">
+                      Add to Wishlist
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

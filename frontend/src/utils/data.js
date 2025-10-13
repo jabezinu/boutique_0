@@ -1,12 +1,12 @@
 // Sample data for the boutique website
 
 export const products = [
-  { id: 1, name: 'Elegant Evening Dress', price: '$150', category: 'Dresses', image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
-  { id: 2, name: 'Classic Black Suit', price: '$250', category: 'Suits', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
-  { id: 3, name: 'Casual Denim Jacket', price: '$80', category: 'Casual', image: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
-  { id: 4, name: 'Summer Floral Dress', price: '$120', category: 'Dresses', image: 'https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
-  { id: 5, name: 'Formal White Shirt', price: '$60', category: 'Casual', image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
-  { id: 6, name: 'Tailored Blazer', price: '$180', category: 'Suits', image: 'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
+  { id: 1, name: 'Elegant Evening Dress', price: '150 ETB', category: 'Dresses', image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
+  { id: 2, name: 'Classic Black Suit', price: '250 ETB', category: 'Suits', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
+  { id: 3, name: 'Casual Denim Jacket', price: '80 ETB', category: 'Casual', image: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
+  { id: 4, name: 'Summer Floral Dress', price: '120 ETB', category: 'Dresses', image: 'https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
+  { id: 5, name: 'Formal White Shirt', price: '60 ETB', category: 'Casual', image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
+  { id: 6, name: 'Tailored Blazer', price: '180 ETB', category: 'Suits', image: 'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
 ];
 
 export const testimonials = [
