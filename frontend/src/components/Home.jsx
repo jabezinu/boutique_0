@@ -1,6 +1,10 @@
 import React from 'react';
 
 const Home = () => {
+  const scrollToSection = (id) => {
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+  };
+
   return (
     <div id="home" className="min-h-screen">
       {/* Hero Section */}
@@ -15,10 +19,16 @@ const Home = () => {
               Discover timeless elegance and contemporary fashion that speaks to your soul
             </p>
             <div className="space-x-4">
-              <button className="bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold py-4 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">
+              <button
+                onClick={() => scrollToSection('shop')}
+                className="bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold py-4 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300"
+              >
                 Shop Collection
               </button>
-              <button className="border-2 border-white text-white hover:bg-white hover:text-black font-semibold py-4 px-8 rounded-full transition-all duration-300">
+              <button
+                onClick={() => scrollToSection('about')}
+                className="border-2 border-white text-white hover:bg-white hover:text-black font-semibold py-4 px-8 rounded-full transition-all duration-300"
+              >
                 Explore More
               </button>
             </div>
