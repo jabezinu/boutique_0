@@ -96,9 +96,12 @@ const Shop = () => {
           <div className="bg-gradient-to-r from-rose-50 to-pink-50 rounded-3xl p-8 max-w-2xl mx-auto">
             <h3 className="text-3xl font-bold text-gray-800 mb-4">Can't Find What You're Looking For?</h3>
             <p className="text-gray-600 mb-6">Contact our style experts for personalized recommendations</p>
-            <button className="bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">
+            <a
+              href="tel:+251901091745"
+              className="bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300 inline-block"
+            >
               Get Style Advice
-            </button>
+            </a>
           </div>
         </div>
       </div>
