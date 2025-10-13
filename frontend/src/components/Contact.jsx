@@ -24,20 +24,14 @@ const Contact = () => {
     {
       icon: '📞',
       title: 'Phone',
-      details: '+1 (555) 123-4567',
+      details: '+251901091745',
       subtext: 'Mon-Fri 9AM-6PM EST'
-    },
-    {
-      icon: '✉️',
-      title: 'Email',
-      details: 'hello@luxeboutique.com',
-      subtext: 'We reply within 24 hours'
     },
     {
       icon: '📍',
       title: 'Location',
-      details: '123 Fashion Avenue',
-      subtext: 'New York, NY 10001'
+      details: 'GRAVIDA Maternity Dresses & Pregnancy Clothes',
+      subtext: 'Addis Ababa, Ethiopia'
     }
   ];
 
@@ -129,19 +123,19 @@ const Contact = () => {
               ))}
             </div>
 
-            {/* Map Placeholder */}
+            {/* Map */}
             <div className="bg-white p-6 rounded-2xl shadow-lg">
               <h3 className="text-2xl font-bold mb-4 text-gray-800">Visit Our Boutique</h3>
-              <div className="bg-gradient-to-br from-gray-100 to-gray-200 h-64 rounded-xl flex items-center justify-center relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-br from-rose-100 to-pink-100 opacity-50"></div>
-                <div className="relative z-10 text-center">
-                  <svg className="w-16 h-16 mx-auto mb-4 text-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                  </svg>
-                  <p className="text-gray-600 font-medium">Interactive Map Coming Soon</p>
-                  <p className="text-gray-500 text-sm mt-2">123 Fashion Avenue, New York, NY</p>
-                </div>
+              <div className="h-64 rounded-xl overflow-hidden">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3001.7234067244885!2d38.786299199999995!3d8.997518699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85a1918959cb%3A0x3d206a29e50b0e8e!2sGRAVIDA%20Maternity%20Dresses%20%26%20Pregnancy%20Clothes!5e1!3m2!1sen!2set!4v1760315959675!5m2!1sen!2set"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen=""
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                ></iframe>
               </div>
             </div>
 
