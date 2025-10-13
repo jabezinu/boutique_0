@@ -70,7 +70,7 @@ const Home = () => {
             </div>
             <div className="group cursor-pointer">
               <div className="relative overflow-hidden rounded-2xl shadow-xl transform group-hover:scale-105 transition-transform duration-300">
-                <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Casual" className="w-full h-64 object-cover" />
+                <img src="/src/assets/images/image2.jpg" alt="Casual Chic" className="w-full h-64 object-contain object-center" />
                 <div className="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-20 transition-all duration-300"></div>
                 <div className="absolute bottom-6 left-6 text-white">
                   <h3 className="text-2xl font-bold">Casual Chic</h3>
