@@ -126,7 +126,7 @@ const Contact = () => {
             {/* Map */}
             <div className="bg-white p-6 rounded-2xl shadow-lg">
               <h3 className="text-2xl font-bold mb-4 text-gray-800">Visit Our Boutique</h3>
-              <div className="h-64 rounded-xl overflow-hidden">
+              <div className="h-64 rounded-xl overflow-hidden mb-4">
                 <iframe
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3001.7234067244885!2d38.786299199999995!3d8.997518699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85a1918959cb%3A0x3d206a29e50b0e8e!2sGRAVIDA%20Maternity%20Dresses%20%26%20Pregnancy%20Clothes!5e1!3m2!1sen!2set!4v1760315959675!5m2!1sen!2set"
                   width="100%"
@@ -136,6 +136,16 @@ const Contact = () => {
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 ></iframe>
+              </div>
+              <div className="text-center">
+                <a
+                  href="https://www.google.com/maps/place/GRAVIDA+Maternity+Dresses+%26+Pregnancy+Clothes/@8.997518699999999,38.786299199999995,15z/data=!4m6!3m5!1s0x164b85a1918959cb:0x3d206a29e50b0e8e!8m2!3d8.997518699999999!4d38.786299199999995!16s%2Fg%2F11c1n8z8z8?entry=ttu&g_ep=EgoyMDI0MTIwNC4wIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold py-3 px-6 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300"
+                >
+                  Comment on Google Maps
+                </a>
               </div>
             </div>
 
