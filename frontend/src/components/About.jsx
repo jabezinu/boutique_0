@@ -103,7 +103,10 @@ const About = () => {
             Join thousands of satisfied customers who trust us for their fashion needs.
             Discover your perfect style today.
           </p>
-          <button className="bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold py-4 px-10 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">
+          <button
+            onClick={() => document.getElementById('shop')?.scrollIntoView({ behavior: 'smooth' })}
+            className="bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold py-4 px-10 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300"
+          >
             Start Shopping
           </button>
         </div>

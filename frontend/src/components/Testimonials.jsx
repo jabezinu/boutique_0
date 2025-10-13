@@ -3,12 +3,14 @@ import { testimonials } from '../utils/data';
 
 const Testimonials = () => {
   const galleryImages = [
-    'https://images.unsplash.com/photo-1445205170230-053b83016050?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
-    'https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
-    'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
-    'https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
-    'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
-    'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+    '/src/assets/images/style1.jpg',
+    '/src/assets/images/style2.jpg',
+    '/src/assets/images/style3.jpg',
+    '/src/assets/images/style4.jpg',
+    '/src/assets/images/style5.jpg',
+    '/src/assets/images/style6.jpg',
+    '/src/assets/images/style7.jpg',
+    '/src/assets/images/style8.jpg'
   ];
 
   return (
@@ -60,7 +62,7 @@ const Testimonials = () => {
                   <img
                     src={image}
                     alt={`Gallery ${index + 1}`}
-                    className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                    className="w-full h-64 object-contain"
                   />
                   <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
                     <svg className="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -73,21 +75,6 @@ const Testimonials = () => {
           </div>
         </div>
 
-        {/* Call to Action */}
-        <div className="text-center bg-gradient-to-r from-rose-50 to-pink-50 rounded-3xl p-12">
-          <h3 className="text-3xl font-bold text-gray-800 mb-4">Ready to Share Your Story?</h3>
-          <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
-            Join our community of fashion enthusiasts. Your style journey inspires others.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">
-              Write a Review
-            </button>
-            <button className="border-2 border-rose-500 text-rose-500 hover:bg-rose-500 hover:text-white font-semibold py-3 px-8 rounded-full transition-all duration-300">
-              Share Your Style
-            </button>
-          </div>
-        </div>
       </div>
     </div>
   );
