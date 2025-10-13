@@ -46,7 +46,7 @@ const Home = () => {
       {/* Featured Categories Preview */}
       <section className="py-20 bg-gradient-to-b from-gray-50 to-white">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-4xl font-bold mb-12 text-gray-800">Curated Collections</h2>
+          <h2 className="text-4xl font-bold mb-12 text-gray-800">Our Collections</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="group cursor-pointer">
               <div className="relative overflow-hidden rounded-2xl shadow-xl transform group-hover:scale-105 transition-transform duration-300">
@@ -60,7 +60,7 @@ const Home = () => {
             </div>
             <div className="group cursor-pointer">
               <div className="relative overflow-hidden rounded-2xl shadow-xl transform group-hover:scale-105 transition-transform duration-300">
-                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Suits" className="w-full h-64 object-cover" />
+                <img src="/src/assets/images/image1.jpg" alt="Tailored Suits" className="w-full h-64 object-contain object-center" />
                 <div className="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-20 transition-all duration-300"></div>
                 <div className="absolute bottom-6 left-6 text-white">
                   <h3 className="text-2xl font-bold">Tailored Suits</h3>
